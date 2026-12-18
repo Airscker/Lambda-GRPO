@@ -1,6 +1,6 @@
 # λ-Controlled GRPO
 
-Code for *λ-Controlled GRPO: Turning Flow-Matching Ratio Instability into a Budgeted Resource*.
+Code for ICLR 2027 Paper: *λ-Controlled GRPO: Turning Flow-Matching Ratio Instability into a Budgeted Resource*.
 
 The repository trains LoRA adapters of Stable Diffusion 3.5 Medium and FLUX.1-dev with
 GRPO, and includes everything needed to rerun the paper's experiments:
